@@ -1,6 +1,6 @@
 {
-  "versionName": "0.20.5",
-  "versionCode": 16,
-  "apkUrl": "https://github.com/jasung/releaseCheck/releases/download/hanen-android/HanEn-Android-0.20.5-debug.apk",
-  "message": "일반 글자 자판에서 물결표(~) 키를 빼고 스페이스바를 넓혔습니다. 물결표는 ?123을 누르면 기본 탭에서 바로 입력할 수 있습니다."
+  "versionName": "0.20.6",
+  "versionCode": 17,
+  "apkUrl": "https://github.com/jasung/releaseCheck/releases/download/hanen-android/HanEn-Android-0.20.6-debug.apk",
+  "message": "Shift를 두 번 누르면 한글·자동 모드에서도 영문 대문자를 계속 입력할 수 있습니다. Shift를 한 번 더 누르면 원래 입력 모드로 돌아갑니다."
 }
