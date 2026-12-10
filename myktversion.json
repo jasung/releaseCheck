@@ -1,13 +1,12 @@
 {
-  "versionName": "1.0.5",
-  "versionCode": 6,
-  "apkFileName": "mykt-1.0.5.apk",
-  "apkUrl": "https://github.com/jasung/releaseCheck/releases/download/mykt/mykt-1.0.5.apk",
+  "versionName": "1.0.6",
+  "versionCode": 7,
+  "apkFileName": "mykt-1.0.6.apk",
+  "apkUrl": "https://github.com/jasung/releaseCheck/releases/download/mykt/mykt-1.0.6.apk",
   "releaseUrl": "https://github.com/jasung/releaseCheck/releases/tag/mykt",
   "message": "새 버전이 있습니다.",
   "required": false,
   "notes": [
-    "KT 사용량 그래프에서 영상통화 사용 시간을 읽어 위젯에 초 단위로 표시합니다.",
-    "위젯 표시 항목에서 실시간 요금을 선택하면 오른쪽 위 버튼으로 사용량과 요금을 전환할 수 있습니다."
+    "로그인, 조회, 오류, 설정, 업데이트 안내를 존댓말로 통일했습니다."
   ]
 }
