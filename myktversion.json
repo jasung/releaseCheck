@@ -1,0 +1,14 @@
+{
+  "versionName": "1.0.3",
+  "versionCode": 4,
+  "apkFileName": "mykt-1.0.3.apk",
+  "apkUrl": "https://github.com/jasung/releaseCheck/releases/download/mykt/mykt-1.0.3.apk",
+  "releaseUrl": "https://github.com/jasung/releaseCheck/releases/tag/mykt",
+  "message": "새 버전이 있습니다.",
+  "required": false,
+  "notes": [
+    "홈 화면에서 남은 데이터를 가장 크게 표시합니다.",
+    "앱 이름과 아이콘을 알뜰KT로 바꾸고 위젯 색상을 개선했습니다.",
+    "앱을 열면 로그인 없이 새 버전을 확인할 수 있습니다."
+  ]
+}
