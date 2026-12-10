@@ -1,12 +1,13 @@
 {
-  "versionName": "1.0.6",
-  "versionCode": 7,
-  "apkFileName": "mykt-1.0.6.apk",
-  "apkUrl": "https://github.com/jasung/releaseCheck/releases/download/mykt/mykt-1.0.6.apk",
+  "versionName": "1.0.7",
+  "versionCode": 8,
+  "apkFileName": "mykt-1.0.7.apk",
+  "apkUrl": "https://github.com/jasung/releaseCheck/releases/download/mykt/mykt-1.0.7.apk",
   "releaseUrl": "https://github.com/jasung/releaseCheck/releases/tag/mykt",
   "message": "새 버전이 있습니다.",
   "required": false,
   "notes": [
-    "로그인, 조회, 오류, 설정, 업데이트 안내를 존댓말로 통일했습니다."
+    "실시간 요금 총액 아래에서 항목별 금액과 할인을 확인할 수 있습니다.",
+    "작은 위젯에서는 오른쪽 위 버튼으로 다음 요금 항목을 확인할 수 있습니다."
   ]
 }
