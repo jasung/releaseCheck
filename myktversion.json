@@ -1,13 +1,13 @@
 {
-  "versionName": "1.0.12",
-  "versionCode": 13,
-  "apkFileName": "mykt-1.0.12.apk",
-  "apkUrl": "https://github.com/jasung/releaseCheck/releases/download/mykt/mykt-1.0.12.apk",
+  "versionName": "1.0.14",
+  "versionCode": 15,
+  "apkFileName": "mykt-1.0.14.apk",
+  "apkUrl": "https://github.com/jasung/releaseCheck/releases/download/mykt/mykt-1.0.14.apk",
   "releaseUrl": "https://github.com/jasung/releaseCheck/releases/tag/mykt",
   "message": "새 버전이 있습니다.",
   "required": false,
   "notes": [
-    "자동 조회가 중단되면 그때까지 읽은 수치와 조회 시각을 저장합니다.",
-    "수치를 하나도 읽지 못하면 한 번 더 예약하고, 앱을 열 때도 밀린 조회를 시작합니다."
+    "자동 로그인을 켜면 KT 로그인 화면을 열 때 저장한 계정으로 로그인합니다.",
+    "위젯 조회 중 세션이 만료돼도 자동 로그인한 뒤 갱신합니다. 비밀번호 확인이나 추가 인증이 필요하면 앱에서 안내합니다."
   ]
 }
