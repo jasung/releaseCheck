@@ -1,13 +1,13 @@
 {
-  "versionName": "1.0.17",
-  "versionCode": 18,
-  "apkFileName": "mykt-1.0.17.apk",
-  "apkUrl": "https://github.com/jasung/releaseCheck/releases/download/mykt/mykt-1.0.17.apk",
+  "versionName": "1.0.18",
+  "versionCode": 19,
+  "apkFileName": "mykt-1.0.18.apk",
+  "apkUrl": "https://github.com/jasung/releaseCheck/releases/download/mykt/mykt-1.0.18.apk",
   "releaseUrl": "https://github.com/jasung/releaseCheck/releases/tag/mykt",
   "message": "새 버전이 있습니다.",
   "required": false,
   "notes": [
-    "조회 기간이나 제목 표기에 따라 실시간 요금의 상세 항목이 빠지던 문제를 수정했습니다.",
-    "같은 달에 총액만 다시 조회되고 금액이 같으면 이전 상세 내역과 확인 시각을 함께 표시합니다."
+    "마이알뜰폰 홈에 보이는 요금 할인액이 앱과 위젯에서 빠지던 문제를 수정했습니다.",
+    "월정액과 요금 할인액을 모두 확인하면 실시간 요금 바로 아래에 월정액에서 할인액을 뺀 통신요금이 나옵니다."
   ]
 }
