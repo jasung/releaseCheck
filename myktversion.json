@@ -1,13 +1,13 @@
 {
-  "versionName": "1.0.18",
-  "versionCode": 19,
-  "apkFileName": "mykt-1.0.18.apk",
-  "apkUrl": "https://github.com/jasung/releaseCheck/releases/download/mykt/mykt-1.0.18.apk",
+  "versionName": "1.0.19",
+  "versionCode": 20,
+  "apkFileName": "mykt-1.0.19.apk",
+  "apkUrl": "https://github.com/jasung/releaseCheck/releases/download/mykt/mykt-1.0.19.apk",
   "releaseUrl": "https://github.com/jasung/releaseCheck/releases/tag/mykt",
   "message": "새 버전이 있습니다.",
   "required": false,
   "notes": [
-    "마이알뜰폰 홈에 보이는 요금 할인액이 앱과 위젯에서 빠지던 문제를 수정했습니다.",
-    "월정액과 요금 할인액을 모두 확인하면 실시간 요금 바로 아래에 월정액에서 할인액을 뺀 통신요금이 나옵니다."
+    "자동 로그인을 켰는데도 위젯에 KT 로그인 필요가 남고 자동 조회가 멈추던 문제를 수정했습니다.",
+    "로그인 버튼이 늦게 나타나거나 로그인 후 사용량이나 요금 화면이 바로 열려도 조회를 이어갑니다."
   ]
 }
